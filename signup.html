@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create your Luxe Store account">
+  <title>Sign Up — Luxe Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/auth.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <a href="index.html" class="auth-back-link" aria-label="Back to store">← Back to Store</a>
+
+  <div class="auth-page">
+    <div class="auth-page__bg"></div>
+    <div class="auth-page__float auth-page__float--1" aria-hidden="true"></div>
+    <div class="auth-page__float auth-page__float--2" aria-hidden="true"></div>
+
+    <div class="auth-card">
+      <div class="auth-card__header">
+        <div class="auth-card__logo">
+          <div class="logo-3d">
+            <div class="logo-3d__icon">
+              <div class="logo-3d__layer logo-3d__layer--front">L</div>
+              <div class="logo-3d__layer logo-3d__layer--back">L</div>
+            </div>
+          </div>
+        </div>
+        <h1 class="auth-card__title">Create Account</h1>
+        <p class="auth-card__subtitle">Join Luxe Store for exclusive benefits</p>
+      </div>
+
+      <form id="signup-form" class="auth-form" novalidate>
+        <div class="auth-form__group">
+          <label class="auth-form__label" for="name">Full Name</label>
+          <div class="auth-form__input-wrapper">
+            <span class="auth-form__input-icon" aria-hidden="true">👤</span>
+            <input type="text" id="name" name="name" class="auth-form__input" placeholder="John Doe" required autocomplete="name">
+          </div>
+          <span class="auth-form__error" role="alert"></span>
+        </div>
+
+        <div class="auth-form__group">
+          <label class="auth-form__label" for="email">Email Address</label>
+          <div class="auth-form__input-wrapper">
+            <span class="auth-form__input-icon" aria-hidden="true">✉</span>
+            <input type="email" id="email" name="email" class="auth-form__input" placeholder="you@example.com" required autocomplete="email">
+          </div>
+          <span class="auth-form__error" role="alert"></span>
+        </div>
+
+        <div class="auth-form__group">
+          <label class="auth-form__label" for="password">Password</label>
+          <div class="auth-form__input-wrapper">
+            <span class="auth-form__input-icon" aria-hidden="true">🔒</span>
+            <input type="password" id="password" name="password" class="auth-form__input" placeholder="Create a strong password" required autocomplete="new-password">
+            <button type="button" class="auth-form__toggle-password" aria-label="Toggle password visibility">👁</button>
+          </div>
+          <div class="password-strength">
+            <div class="password-strength__bar">
+              <div class="password-strength__fill"></div>
+            </div>
+            <span class="password-strength__text"></span>
+          </div>
+          <span class="auth-form__error" role="alert"></span>
+        </div>
+
+        <div class="auth-form__group">
+          <label class="auth-form__label" for="confirmPassword">Confirm Password</label>
+          <div class="auth-form__input-wrapper">
+            <span class="auth-form__input-icon" aria-hidden="true">🔒</span>
+            <input type="password" id="confirmPassword" name="confirmPassword" class="auth-form__input" placeholder="Confirm your password" required autocomplete="new-password">
+            <button type="button" class="auth-form__toggle-password" aria-label="Toggle password visibility">👁</button>
+          </div>
+          <span class="auth-form__error" role="alert"></span>
+        </div>
+
+        <div class="auth-form__group">
+          <label class="auth-form__checkbox">
+            <input type="checkbox" name="terms" required>
+            I agree to the <a href="#" class="auth-form__link">Terms of Service</a> and <a href="#" class="auth-form__link">Privacy Policy</a>
+          </label>
+        </div>
+
+        <button type="submit" class="auth-form__submit">Create Account</button>
+
+        <div class="auth-divider">or sign up with</div>
+
+        <div class="auth-social">
+          <button type="button" class="auth-social__btn" aria-label="Sign up with Google">
+            <span>G</span> Google
+          </button>
+          <button type="button" class="auth-social__btn" aria-label="Sign up with Apple">
+            <span></span> Apple
+          </button>
+        </div>
+      </form>
+
+      <p class="auth-card__footer">
+        Already have an account? <a href="login.html">Sign in</a>
+      </p>
+    </div>
+  </div>
+
+  <div class="toast-container" role="alert" aria-live="polite"></div>
+
+  <script src="js/auth.js"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => Auth.initSignup());</script>
+</body>
+</html>

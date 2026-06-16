@@ -1,0 +1,106 @@
+/* ============================================
+   LUXE STORE — Design Tokens & CSS Variables
+   ============================================ */
+
+:root {
+  /* Color Palette */
+  --color-warm-white: #F8F8F8;
+  --color-soft-beige: #EDE6DD;
+  --color-charcoal: #2F2F2F;
+  --color-sage: #A8B8A5;
+  --color-blue-gray: #8FA3B8;
+  --color-white: #FFFFFF;
+  --color-black: #1A1A1A;
+  --color-gold: #C4A882;
+  --color-error: #D4726A;
+  --color-success: #7BAE7F;
+  --color-warning: #D4A574;
+
+  /* Semantic Colors */
+  --bg-primary: var(--color-warm-white);
+  --bg-secondary: var(--color-soft-beige);
+  --bg-card: rgba(255, 255, 255, 0.75);
+  --bg-glass: rgba(255, 255, 255, 0.55);
+  --text-primary: var(--color-charcoal);
+  --text-secondary: #6B6B6B;
+  --text-muted: #9A9A9A;
+  --accent-primary: var(--color-sage);
+  --accent-secondary: var(--color-blue-gray);
+  --border-color: rgba(47, 47, 47, 0.1);
+  --shadow-color: rgba(47, 47, 47, 0.08);
+
+  /* Typography */
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-accent: 'Montserrat', sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2rem;
+  --text-4xl: 2.5rem;
+  --text-5xl: 3.5rem;
+
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --space-4xl: 6rem;
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px var(--shadow-color);
+  --shadow-md: 0 4px 20px var(--shadow-color);
+  --shadow-lg: 0 8px 40px rgba(47, 47, 47, 0.12);
+  --shadow-xl: 0 16px 60px rgba(47, 47, 47, 0.15);
+  --shadow-neu: 6px 6px 12px rgba(47, 47, 47, 0.08), -6px -6px 12px rgba(255, 255, 255, 0.9);
+  --shadow-neu-inset: inset 4px 4px 8px rgba(47, 47, 47, 0.06), inset -4px -4px 8px rgba(255, 255, 255, 0.8);
+  --shadow-glow: 0 0 30px rgba(168, 184, 165, 0.3);
+
+  /* Transitions */
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-bounce: 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* Layout */
+  --navbar-height: 72px;
+  --container-max: 1280px;
+  --sidebar-width: 420px;
+
+  /* Z-Index Scale */
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-overlay: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+  --z-loader: 600;
+}
+
+/* Dark Mode Overrides */
+[data-theme="dark"] {
+  --bg-primary: #1A1A1A;
+  --bg-secondary: #252525;
+  --bg-card: rgba(40, 40, 40, 0.85);
+  --bg-glass: rgba(30, 30, 30, 0.7);
+  --text-primary: #F0F0F0;
+  --text-secondary: #B0B0B0;
+  --text-muted: #777777;
+  --border-color: rgba(255, 255, 255, 0.08);
+  --shadow-color: rgba(0, 0, 0, 0.3);
+  --shadow-neu: 6px 6px 12px rgba(0, 0, 0, 0.3), -6px -6px 12px rgba(60, 60, 60, 0.2);
+  --shadow-neu-inset: inset 4px 4px 8px rgba(0, 0, 0, 0.2), inset -4px -4px 8px rgba(60, 60, 60, 0.15);
+}

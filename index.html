@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Luxe Store — Premium online shopping for electronics, fashion, furniture, beauty, sports, and accessories. Discover luxury products with exclusive deals.">
+  <meta name="keywords" content="ecommerce, luxury shopping, online store, fashion, electronics">
+  <meta name="theme-color" content="#A8B8A5">
+  <title>Luxe Store — Premium Online Shopping</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div class="loading-screen" role="status" aria-label="Loading">
+    <div class="loader-logo">
+      <div class="logo-3d">
+        <div class="logo-3d__icon">
+          <div class="logo-3d__layer logo-3d__layer--front">L</div>
+          <div class="logo-3d__layer logo-3d__layer--back">L</div>
+        </div>
+      </div>
+    </div>
+    <div class="loader-spinner" aria-hidden="true"></div>
+    <p class="loader-text">Loading Luxe Store...</p>
+  </div>
+
+  <!-- Promotional Banner -->
+  <div class="promo-banner" role="banner">
+    <span>✨ <strong>Free Shipping</strong> on orders over $100 — Use code <strong>LUXE2026</strong></span>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" role="banner">
+    <div class="navbar__inner">
+      <a href="index.html" class="logo-3d" aria-label="Luxe Store Home">
+        <div class="logo-3d__icon">
+          <div class="logo-3d__layer logo-3d__layer--front">L</div>
+          <div class="logo-3d__layer logo-3d__layer--back">L</div>
+        </div>
+        <span class="logo-3d__text">LUXE</span>
+      </a>
+
+      <nav class="navbar__nav" role="navigation" aria-label="Main navigation">
+        <a href="#home" class="navbar__link active">Home</a>
+        <a href="#shop" class="navbar__link">Shop</a>
+        <a href="#categories" class="navbar__link">Categories</a>
+        <a href="#new-arrivals" class="navbar__link">New Arrivals</a>
+        <a href="#deals" class="navbar__link">Deals</a>
+        <a href="#about" class="navbar__link">About</a>
+        <a href="#contact" class="navbar__link">Contact</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <div class="search-wrapper">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input type="search" class="search-input" placeholder="Search products..." aria-label="Search products">
+          <div class="search-suggestions" role="listbox" aria-label="Search suggestions"></div>
+        </div>
+
+        <a href="login.html" class="nav-icon-btn" aria-label="User profile" title="Profile">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </a>
+
+        <button class="nav-icon-btn" aria-label="Wishlist" title="Wishlist">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </button>
+
+        <button class="nav-icon-btn" data-cart-open aria-label="Shopping cart" title="Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-count" style="display:none">0</span>
+        </button>
+
+        <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <nav class="mobile-menu" role="navigation" aria-label="Mobile navigation">
+    <a href="#home" class="mobile-menu__link">Home</a>
+    <a href="#shop" class="mobile-menu__link">Shop</a>
+    <a href="#categories" class="mobile-menu__link">Categories</a>
+    <a href="#new-arrivals" class="mobile-menu__link">New Arrivals</a>
+    <a href="#deals" class="mobile-menu__link">Deals</a>
+    <a href="#about" class="mobile-menu__link">About</a>
+    <a href="#contact" class="mobile-menu__link">Contact</a>
+    <a href="login.html" class="mobile-menu__link">Sign In</a>
+  </nav>
+
+  <!-- Overlay -->
+  <div class="overlay" aria-hidden="true"></div>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero" aria-label="Hero">
+      <div class="hero__bg"></div>
+      <div class="hero__floats" aria-hidden="true">
+        <div class="hero__float hero__float--1"></div>
+        <div class="hero__float hero__float--2"></div>
+        <div class="hero__float hero__float--3"></div>
+      </div>
+      <div class="container">
+        <div class="hero__content reveal">
+          <div class="hero__badge">
+            <span>✦</span> New Collection 2026
+          </div>
+          <h1 class="hero__title">
+            Discover <span>Luxury</span> That Defines You
+          </h1>
+          <p class="hero__description">
+            Curated premium products crafted for the modern lifestyle. Experience elegance, quality, and sophistication in every purchase.
+          </p>
+          <div class="hero__actions">
+            <a href="#shop" class="btn btn-primary btn-lg">Shop Now</a>
+            <a href="#categories" class="btn btn-secondary btn-lg">Explore Collection</a>
+          </div>
+        </div>
+        <div class="hero__visual reveal stagger-2">
+          <div class="hero__visual-card">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&h=450&fit=crop" alt="Luxury shopping collection showcase" loading="eager" width="600" height="450">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section id="shop" class="section" aria-label="Shop">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Our Products</span>
+          <h2 class="section-title">Shop the Collection</h2>
+          <p class="section-subtitle">Handpicked premium products across all categories, designed for those who appreciate the finer things.</p>
+        </div>
+        <div id="shop-products" class="products-grid"></div>
+      </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="section" style="background: var(--bg-secondary);" aria-label="Categories">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Browse By</span>
+          <h2 class="section-title">Shop by Category</h2>
+          <p class="section-subtitle">Find exactly what you're looking for with our curated category collections.</p>
+        </div>
+        <div class="category-tabs reveal" role="tablist" aria-label="Product categories">
+          <button class="category-tab active" data-category="all" role="tab" aria-selected="true"><span class="category-tab__icon">⊞</span> All</button>
+          <button class="category-tab" data-category="electronics" role="tab"><span class="category-tab__icon">⚡</span> Electronics</button>
+          <button class="category-tab" data-category="fashion" role="tab"><span class="category-tab__icon">✦</span> Fashion</button>
+          <button class="category-tab" data-category="furniture" role="tab"><span class="category-tab__icon">⌂</span> Furniture</button>
+          <button class="category-tab" data-category="beauty" role="tab"><span class="category-tab__icon">✿</span> Beauty</button>
+          <button class="category-tab" data-category="sports" role="tab"><span class="category-tab__icon">◎</span> Sports</button>
+          <button class="category-tab" data-category="accessories" role="tab"><span class="category-tab__icon">◈</span> Accessories</button>
+        </div>
+        <div id="category-products" style="transition: opacity 0.3s ease, transform 0.3s ease;" role="tabpanel"></div>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="new-arrivals" class="section" aria-label="Featured products">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Featured</span>
+          <h2 class="section-title">Featured Products</h2>
+          <p class="section-subtitle">Our most loved and trending products, chosen by our style experts.</p>
+        </div>
+        <div id="featured-products"></div>
+      </div>
+    </section>
+
+    <!-- Special Offers -->
+    <section id="deals" class="section" style="background: var(--bg-secondary);" aria-label="Special offers">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Limited Time</span>
+          <h2 class="section-title">Flash Sale</h2>
+          <p class="section-subtitle">Don't miss out on these exclusive deals. Hurry before they're gone!</p>
+        </div>
+
+        <div class="countdown reveal" aria-label="Sale countdown timer">
+          <div class="countdown__item">
+            <div class="countdown__value" data-countdown="days">00</div>
+            <div class="countdown__label">Days</div>
+          </div>
+          <div class="countdown__item">
+            <div class="countdown__value" data-countdown="hours">00</div>
+            <div class="countdown__label">Hours</div>
+          </div>
+          <div class="countdown__item">
+            <div class="countdown__value" data-countdown="minutes">00</div>
+            <div class="countdown__label">Minutes</div>
+          </div>
+          <div class="countdown__item">
+            <div class="countdown__value" data-countdown="seconds">00</div>
+            <div class="countdown__label">Seconds</div>
+          </div>
+        </div>
+
+        <div class="offers-grid reveal">
+          <article class="offer-card">
+            <div class="offer-card__discount">40<span>% OFF</span></div>
+            <img class="offer-card__image" src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=500&h=300&fit=crop" alt="Electronics flash sale" loading="lazy">
+            <div class="offer-card__body">
+              <h3>Electronics Mega Sale</h3>
+              <p style="color: var(--text-secondary); font-size: var(--text-sm); margin-top: var(--space-sm);">Up to 40% off on premium gadgets and accessories.</p>
+              <a href="#shop" class="btn btn-primary btn-sm" style="margin-top: var(--space-md);">Shop Deals</a>
+            </div>
+          </article>
+          <article class="offer-card">
+            <div class="offer-card__discount">30<span>% OFF</span></div>
+            <img class="offer-card__image" src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=500&h=300&fit=crop" alt="Fashion flash sale" loading="lazy">
+            <div class="offer-card__body">
+              <h3>Fashion Week Special</h3>
+              <p style="color: var(--text-secondary); font-size: var(--text-sm); margin-top: var(--space-sm);">Exclusive designer pieces at unbeatable prices.</p>
+              <a href="#shop" class="btn btn-primary btn-sm" style="margin-top: var(--space-md);">Shop Deals</a>
+            </div>
+          </article>
+          <article class="offer-card">
+            <div class="offer-card__discount">25<span>% OFF</span></div>
+            <img class="offer-card__image" src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=500&h=300&fit=crop" alt="Home decor flash sale" loading="lazy">
+            <div class="offer-card__body">
+              <h3>Home & Living Sale</h3>
+              <p style="color: var(--text-secondary); font-size: var(--text-sm); margin-top: var(--space-sm);">Transform your space with premium furniture deals.</p>
+              <a href="#shop" class="btn btn-primary btn-sm" style="margin-top: var(--space-md);">Shop Deals</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section" aria-label="Customer reviews">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Testimonials</span>
+          <h2 class="section-title">What Our Customers Say</h2>
+          <p class="section-subtitle">Trusted by thousands of satisfied customers worldwide.</p>
+        </div>
+
+        <div class="testimonials-carousel reveal">
+          <button class="carousel-nav carousel-nav--prev" aria-label="Previous testimonial">‹</button>
+          <div style="overflow: hidden;">
+            <div class="testimonials-track">
+              <!-- Testimonials rendered via JS below, static fallback included -->
+            </div>
+          </div>
+          <button class="carousel-nav carousel-nav--next" aria-label="Next testimonial">›</button>
+          <div class="carousel-dots" role="tablist" aria-label="Testimonial navigation"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section" style="background: var(--bg-secondary);" aria-label="About us">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">About Us</span>
+          <h2 class="section-title">The Luxe Store Story</h2>
+          <p class="section-subtitle">We believe luxury should be accessible, sustainable, and beautifully designed. Since 2020, we've curated the finest products from around the world.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section id="contact" class="section" aria-label="Newsletter">
+      <div class="container">
+        <div class="newsletter reveal">
+          <h2 class="newsletter__title">Stay in the Loop</h2>
+          <p class="newsletter__subtitle">Subscribe for exclusive offers, new arrivals, and style inspiration.</p>
+          <form class="newsletter__form" novalidate>
+            <input type="email" class="newsletter__input" placeholder="Enter your email address" aria-label="Email address" required>
+            <button type="submit" class="newsletter__btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="logo-3d" aria-label="Luxe Store">
+            <div class="logo-3d__icon">
+              <div class="logo-3d__layer logo-3d__layer--front">L</div>
+              <div class="logo-3d__layer logo-3d__layer--back">L</div>
+            </div>
+            <span class="logo-3d__text">LUXE</span>
+          </a>
+          <p>Premium online shopping experience. Curated luxury products for the modern lifestyle.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">in</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="Pinterest">P</a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer__heading">Quick Links</h3>
+          <ul class="footer__links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="login.html">Sign In</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Categories</h3>
+          <ul class="footer__links">
+            <li><a href="#categories">Electronics</a></li>
+            <li><a href="#categories">Fashion</a></li>
+            <li><a href="#categories">Furniture</a></li>
+            <li><a href="#categories">Beauty</a></li>
+            <li><a href="#categories">Sports</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Contact</h3>
+          <ul class="footer__contact">
+            <li>📍 123 Luxury Avenue, NY 10001</li>
+            <li>📞 +1 (555) 123-4567</li>
+            <li>✉ hello@luxestore.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 Luxe Store. All rights reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Sidebar -->
+  <aside class="cart-sidebar" role="dialog" aria-label="Shopping cart">
+    <div class="cart-sidebar__header">
+      <h2 class="cart-sidebar__title">Your Cart</h2>
+      <button class="cart-sidebar__close" aria-label="Close cart">✕</button>
+    </div>
+    <div class="cart-sidebar__items"></div>
+    <div class="cart-sidebar__footer">
+      <div class="cart-sidebar__total">
+        <span class="cart-sidebar__total-label">Total</span>
+        <span class="cart-sidebar__total-value">$0.00</span>
+      </div>
+      <button class="cart-sidebar__checkout">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Quick View Modal -->
+  <div class="modal quick-view-modal" role="dialog" aria-label="Product quick view" aria-modal="true">
+    <div class="modal__content">
+      <button class="modal__close" aria-label="Close modal">✕</button>
+      <div class="modal__body">
+        <img class="modal__image" src="" alt="" loading="lazy">
+        <div class="modal__info">
+          <span class="product-card__category modal__category"></span>
+          <h2>Product Name</h2>
+          <div class="product-card__rating">
+            <span class="stars modal__stars"></span>
+          </div>
+          <div class="price" style="margin: var(--space-md) 0;">
+            <span class="price__current modal__price-current"></span>
+            <span class="price__original modal__price-original"></span>
+            <span class="price__discount modal__price-discount"></span>
+          </div>
+          <p class="modal__description">Premium quality product crafted with attention to detail. Experience luxury in every aspect of this beautifully designed item.</p>
+          <div class="modal__actions">
+            <button class="btn btn-primary modal__add-cart" data-id="">Add to Cart</button>
+            <button class="btn btn-outline" onclick="UI.closeQuickView()">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Elements -->
+  <div class="fab-group">
+    <button class="fab fab--theme" data-theme-toggle aria-label="Toggle dark mode" title="Toggle theme">🌙</button>
+  </div>
+  <button class="back-to-top" aria-label="Back to top" title="Back to top">↑</button>
+
+  <!-- Toast Container -->
+  <div class="toast-container" role="alert" aria-live="polite"></div>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+
+  <!-- Render Testimonials -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const track = document.querySelector('.testimonials-track');
+      const dotsContainer = document.querySelector('.carousel-dots');
+      if (!track) return;
+
+      track.innerHTML = TESTIMONIALS.map(t => `
+        <div class="testimonial-card">
+          <div class="testimonial-card__header">
+            <img class="testimonial-card__avatar" src="${t.avatar}" alt="${t.name}" loading="lazy" width="48" height="48">
+            <div>
+              <div class="testimonial-card__name">${t.name}</div>
+              <div class="testimonial-card__role">${t.role}</div>
+            </div>
+          </div>
+          <p class="testimonial-card__text">"${t.text}"</p>
+          <div class="testimonial-card__stars stars">${'★'.repeat(t.rating)}${'<span class="star-empty">★</span>'.repeat(5 - t.rating)}</div>
+        </div>
+      `).join('');
+
+      if (dotsContainer) {
+        dotsContainer.innerHTML = TESTIMONIALS.map((_, i) =>
+          `<button class="carousel-dot${i === 0 ? ' active' : ''}" role="tab" aria-label="Testimonial ${i + 1}"></button>`
+        ).join('');
+      }
+
+      UI.initCarousel();
+    });
+  </script>
+</body>
+</html>
